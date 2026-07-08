@@ -22,7 +22,7 @@
 }
 
 .pink_container {
-    @apply w-full bg-primary min-h-[530px] flex justify-center items-center flex-col py-10 px-6;
+    @apply w-full bg-destructive min-h-[530px] flex justify-center items-center flex-col py-10 px-6;
 }
 
 @layer utilities {
